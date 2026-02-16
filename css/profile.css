@@ -1,0 +1,449 @@
+/* ===================Responsive================= */
+
+/* LabTop */
+@media (min-width: 1200px) {
+    nav .container ul li:last-child a {
+        background-color: var(--pink);
+        color: white;
+    }
+
+    .sec-1 .content {
+        flex-wrap: nowrap;
+    }
+
+    .sec-1 .content {
+        width: 65%;
+    }
+
+    .sec-1 .content .sm-content {
+        margin-left: 30px;
+    }
+
+    .sec-1 .content img {
+        width: 40%;
+    }
+
+    .sec-1 .progress {
+        width: 32.5%;
+        margin-left: 20px;
+    }
+
+    .contact a {
+        width: 48.5%;
+    }
+
+    .sec-2 .contact {
+        gap: 25px;
+    }
+}
+
+/* Ipad */
+@media (min-width: 992px) and (max-width: 1199px) {
+    nav .container ul li:last-child a {
+        background-color: var(--pink);
+        color: white;
+    }
+
+    .sec-1 .content {
+        flex-wrap: nowrap;
+    }
+
+    .sec-1 .content {
+        width: 65%;
+    }
+
+    .sec-1 .content .sm-content {
+        margin-left: 30px;
+    }
+
+    .sec-1 .content img {
+        width: 40%;
+    }
+
+    .sec-1 .progress {
+        width: 32%;
+        margin-left: 20px;
+    }
+
+    .contact a {
+        width: 48.5%;
+    }
+
+    .sec-2 .contact {
+        gap: 20px;
+    }
+}
+
+/* min Ipad */
+@media (min-width: 577px) and (max-width: 991.98px) {
+    nav .container ul li:last-child a {
+        background-color: var(--pink);
+        color: white;
+        padding: 5px 10px;
+        border-radius: 20px;
+    }
+
+    .sec-1 .content {
+        flex-wrap: wrap;
+    }
+
+    .sec-1 .content {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .sec-1 .content img {
+        width: 60%;
+        margin: auto;
+    }
+
+    .sec-1 .content .sm-content {
+        margin: 10px 0px;
+    }
+
+    .sec-1 .progress {
+        width: 100%;
+        margin: 0;
+    }
+
+    .contact a {
+        width: 100%;
+    }
+
+    .sec-2 .contact {
+        gap: 15px;
+    }
+}
+
+/* Phone */
+@media (max-width: 576px) {
+    nav .container ul li:last-child a {
+        background-color: var(--pink);
+        color: white;
+        padding: 5px 10px;
+        border-radius: 20px;
+    }
+
+    .sec-1 .content {
+        flex-wrap: wrap;
+    }
+
+    .sec-1 .content {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .sec-1 .content img {
+        width: 60%;
+        margin: auto;
+    }
+
+    .sec-1 .content .sm-content {
+        margin: 10px 0px;
+    }
+
+    .sec-1 .progress {
+        width: 100%;
+        margin: 0;
+    }
+
+    .contact a {
+        width: 100%;
+    }
+
+    .sec-2 .contact {
+        gap: 18px;
+    }
+}
+
+/* Start sec-1 */
+.container main .sm-container .sec-1 {
+    padding: 25px;
+    background-color: var(--bg-main);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sec-1 .content {
+    display: flex;
+    align-items: center;
+}
+
+.sec-1 .content img {
+    border-radius: 25px;
+}
+
+.sec-1 .content .sm-content span {
+    display: inline-block;
+    background-color: var(--pink);
+    padding: 5px 15px;
+    border-radius: 25px;
+    margin-bottom: 10px;
+}
+
+.sec-1 .content .sm-content h1 {
+    margin-bottom: 20px;
+}
+
+.sec-1 .content .sm-content p {
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.sec-1 .content .sm-content p.light {
+    color: var(--pink);
+    margin-bottom: 3px;
+    font-size: 18px;
+    letter-spacing: 0px;
+}
+
+.sec-1 .progress {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 200px;
+    background-color: var(--bg-card);
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.sec-1 .progress .row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sec-1 .progress .row span {
+    color: var(--text-muted);
+}
+
+.sec-1 .progress .row .progres {
+    width: 100%;
+    height: 5px;
+    background-color: var(--bg-main);
+    margin-top: 3px;
+    border-radius: 5px;
+}
+
+.sec-1 .progress .row .progres .prog{
+    height: 5px;
+    background-color: var(--pink);
+    border-radius: 5px;
+}
+
+.sec-1 .progress .row .progres .prog1 {
+    width: 95%;
+}
+.sec-1 .progress .row .progres .prog2 {
+    width: 90%;
+}
+.sec-1 .progress .row .progres .prog3 {
+    width: 65%;
+}
+.sec-1 .progress .row .progres .prog4 {
+    width: 35%;
+}
+/* end sec-1 */
+
+/* start sec-2 */
+.container main .sm-container .sec-2 {
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.sec-2 h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+.sec-2 h2 span {
+    color: var(--pink);
+    text-decoration: underline;
+}
+
+.sec-2 .contact {
+    width: 100%;
+    background-color: var(--bg-main);
+    margin-top: 30px;
+    border-radius: 25px;
+    padding: 35px 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.contact a {
+    color: white;
+    display: block;
+}
+
+.sec-2 .contact .whats {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.sec-2 .contact .whats:hover {
+    transform: translateY(-5px);
+}
+
+.whats-icon {
+    background: linear-gradient(135deg, #0f9d58, #25d366);
+    color: white;
+    border: 5px solid #25d366;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.5);
+    z-index: 15;
+    font-size: 50px;
+    border-radius: 50%;
+    padding: 8px;
+    transition: 0.4s ease;
+}
+
+.whats:hover .whats-icon {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(37, 211, 102, 0.9);
+}
+
+.facebook-icon {
+    background: linear-gradient(135deg, #1877f2, #42a5f5);
+    color: white;
+    border: 5px solid #1877f2;
+    box-shadow: 0 0 15px rgba(24, 119, 242, 0.5);
+    z-index: 15;
+    font-size: 50px;
+    border-radius: 50%;
+    padding: 8px;
+    transition: 0.4s ease;
+}
+
+.whats:hover .facebook-icon {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(24, 119, 242, 0.9);
+}
+
+.telegram-icon {
+    background: linear-gradient(135deg, #0088cc, #34b7f1);
+    color: white;
+    border: 5px solid #0088cc;
+    box-shadow: 0 0 15px rgba(0, 136, 204, 0.5);
+    z-index: 15;
+    font-size: 50px;
+    border-radius: 50%;
+    padding: 8px;
+    transition: 0.4s ease;
+}
+
+.whats:hover .telegram-icon {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 136, 204, 0.9);
+}
+
+.linkedin-icon {
+    background: linear-gradient(135deg, #0077b5, #00a0dc);
+    color: white;
+    border: 5px solid #0077b5;
+    box-shadow: 0 0 15px rgba(0, 119, 181, 0.5);
+    z-index: 15;
+    font-size: 50px;
+    border-radius: 50%;
+    padding: 8px;
+    transition: 0.4s ease;
+}
+
+.whats:hover .linkedin-icon {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(0, 119, 181, 0.9);
+}
+
+.sec-2 .contact .whats .social {
+    background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+    padding: 18px 20px 18px 55px;
+    width: 100%;
+    border-radius: 50px;
+    position: relative;
+    left: -35px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.4s ease;
+}
+
+.sec-2 .contact .whats:hover .social {
+    transform: translateX(5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.sec-2 .contact .whats .social::before {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0));
+    border-radius: 50px;
+    top: 0;
+    left: 0;
+    transition: width 0.4s ease;
+    z-index: 1;
+}
+
+.sec-2 .contact .whats:hover .social::before {
+    width: 100%;
+}
+
+.sec-2 .contact .whats .social h4 {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+    transition: 0.4s ease;
+}
+
+.sec-2 .contact .whats .social .wts {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+}
+
+.sec-2 .contact .whats .social .ph {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+
+
+.sec-2 .contact .whats .social .wts {
+    text-transform: uppercase;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.sec-2 .contact .whats .social .ph {
+    position: absolute;
+    top: 17px;
+    font-size: 15px;
+    font-weight: 500;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: 0.4s ease;
+}
+
+.sec-2 .contact .whats:hover .wts {
+    opacity: 0;
+    transform: translateX(10px);
+}
+
+.sec-2 .contact .whats:hover .ph {
+    opacity: 1;
+    transform: translateX(0);
+}

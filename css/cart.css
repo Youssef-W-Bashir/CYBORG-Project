@@ -1,0 +1,118 @@
+.table-wrapper {
+  background: #27292a;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  margin-top: 110px;
+}
+
+.table-wrapper h3 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+.table-responsive {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-main);
+}
+
+thead {
+  background-color: var(--pink);
+}
+
+thead th {
+  padding: 15px;
+}
+
+tbody td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid white;
+}
+
+tbody tr:hover {
+  background-color: #1e1e1e;
+  transform: scale(1.01);
+}
+
+.btn {
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background-color: #0d6efd;
+}
+
+.btn-edit:hover {
+  background-color: #084298;
+}
+
+.btn-delete {
+  background-color: red;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: rgb(108, 7, 7);
+}
+
+tfoot td{
+  padding: 14px;
+  border-bottom: 1px solid #e9ecef;
+  font-weight: 900;
+  text-align: center;
+}
+
+/* LabTop */
+@media (min-width: 1200px) {
+  .table-wrapper {
+    padding: 40px 30px;
+  }
+}
+
+/* Ipad */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .table-wrapper {
+    padding: 40px 25px;
+  }
+}
+
+/* min Ipad */
+@media (min-width: 577px) and (max-width: 991.98px) {
+  .table-wrapper {
+    padding: 40px 15px;
+  }
+}
+
+/* mobile */
+@media (max-width: 576px) {
+  .table-wrapper {
+    padding: 40px 15px;
+    margin-top: 90px;
+  }
+
+  table {
+    width: 100%;
+  }
+
+  thead th,
+  tbody td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .btn {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}

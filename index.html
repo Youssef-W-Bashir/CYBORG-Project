@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fire-Project</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- start Header -->
+    <header>
+      <!-- start navBar -->
+      <nav id="navBar">
+        <div class="container">
+          <div class="img-ser">
+            <img src="images/logo.png" alt="" />
+            <div class="inp">
+              <i class="fa-solid fa-magnifying-glass icon-ser"></i>
+              <input type="text" name="search" placeholder="Type Something" />
+            </div>
+            <a href="cart.html">
+              <div class="download">
+                <i class="fa-solid fa-download icon-down"></i>
+                <span id="count">0</span>
+              </div>
+            </a>
+          </div>
+          <div class="dropdown">
+            <button id="btn"><i class="fa-solid fa-bars-staggered"></i></button>
+            <ul id="menu" class="dropdown-menu close">
+              <li><a href="index.html" class="active">Home</a></li>
+              <li><a href="browse.html">Browse</a></li>
+              <li><a href="details.html">Details</a></li>
+              <li><a href="streams.html">Streams</a></li>
+              <li>
+                <a href="profile.html"
+                  ><span>Profile</span>
+                  <img src="images/profile-header.jpg" alt=""
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- end navBar -->
+    </header>
+    <!-- end Header -->
+
+    <div class="container">
+      <main>
+        <div class="sm-container">
+          <!-- Start Section-one -->
+          <section class="sec-1">
+            <div class="content">
+              <p>Welcome To Cyborg</p>
+              <h1><span>Browse</span> Our Popular Games Here</h1>
+              <a href="browse.html">Browse Now</a>
+            </div>
+          </section>
+          <!-- end Section-one -->
+
+          <!-- Start Section-two -->
+          <section class="sec-2">
+            <h2><span>Most Popular</span> Right Now</h2>
+            <div class="cards" id="cards">
+              <div class="one-card" id="carrd">
+                <div class="card-img">
+                  <img src="images/popular-01.jpg" alt="" class="product-img" />
+                </div>
+                <div class="content">
+                  <div class="left">
+                    <h4><span class="product-name">Fortnite</span></h4>
+                    <span class="product-desc">Sandbox</span>
+                  </div>
+                  <div class="right">
+                    <ul>
+                      <li>
+                        <span class="icon-rate"
+                          ><i class="fa-solid fa-star"></i></span
+                        ><span class="product-rating">4.9</span>
+                      </li>
+                      <li>
+                        <span class="icon-down"
+                          ><i class="fa-solid fa-download"></i></span
+                        ><span class="product-downloads">1.08M</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="price"><span class="product-price">200</span>$</div>
+                <button class="btn-download" data-id="1">
+                  Download <i class="fa-solid fa-download"></i>
+                </button>
+                <button class="btn-remove">
+                  <i class="fa-solid fa-trash-can"></i>
+                </button>
+              </div>
+            </div>
+            <div class="link-more">
+              <a href="browse.html" class="more-game">Discover Popular</a>
+            </div>
+          </section>
+          <!-- end Section-two -->
+
+          <!-- Start Section-three -->
+          <section class="sec-3">
+            <h2><span>Your Gaming</span> Library</h2>
+            <div class="layer">
+              <div class="img-coulmn">
+                <img src="images/stream-01.jpg" alt="" />
+              </div>
+              <div class="coulmn">
+                <h4>Dota 2</h4>
+                <span>Sandbox</span>
+              </div>
+              <div class="coulmn">
+                <h4>Date Added</h4>
+                <span>24/08/2036</span>
+              </div>
+              <div class="coulmn">
+                <h4>Hours Played</h4>
+                <span>634 H 22 Mins</span>
+              </div>
+              <div class="coulmn">
+                <h4>Currently</h4>
+                <span>Downloaded</span>
+              </div>
+              <button>Downloaded</button>
+            </div>
+            <div class="layer">
+              <div class="img-coulmn">
+                <img src="images/stream-08.jpg" alt="" />
+              </div>
+              <div class="coulmn">
+                <h4>Dota 2</h4>
+                <span>Sandbox</span>
+              </div>
+              <div class="coulmn">
+                <h4>Date Added</h4>
+                <span>24/08/2036</span>
+              </div>
+              <div class="coulmn">
+                <h4>Hours Played</h4>
+                <span>634 H 22 Mins</span>
+              </div>
+              <div class="coulmn">
+                <h4>Currently</h4>
+                <span>Downloaded</span>
+              </div>
+              <button class="active">Download</button>
+            </div>
+            <div class="layer">
+              <div class="img-coulmn">
+                <img src="images/stream-07.jpg" alt="" />
+              </div>
+              <div class="coulmn">
+                <h4>Dota 2</h4>
+                <span>Sandbox</span>
+              </div>
+              <div class="coulmn">
+                <h4>Date Added</h4>
+                <span>24/08/2036</span>
+              </div>
+              <div class="coulmn">
+                <h4>Hours Played</h4>
+                <span>634 H 22 Mins</span>
+              </div>
+              <div class="coulmn">
+                <h4>Currently</h4>
+                <span>Downloaded</span>
+              </div>
+              <button>Downloaded</button>
+            </div>
+            <div class="link-library">
+              <a href="profile.html" class="library-games">View Your Library</a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <p>
+        Copyright &copy; 0006 MyWebsite <span>P1</span>. All rights reserved.
+      </p>
+      <p>Developed By <span>&lt; &yen;oussef Waleed &gt;</span></p>
+    </footer>
+
+    <script src="JS/all.min.js"></script>
+    <script src="JS/basics.js"></script>
+    <script src="JS/main.js"></script>
+    <!-- <script src="JS/cart.js"></script> -->
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fire-Project</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body>
+    <!-- start Header -->
+    <header>
+      <!-- start navBar -->
+      <nav id="navBar">
+        <div class="container">
+          <div class="img-ser">
+            <img src="images/logo.png" alt="" />
+            <div class="inp">
+              <i class="fa-solid fa-magnifying-glass icon-ser"></i>
+              <input type="text" name="search" placeholder="Type Something" />
+            </div>
+            <a href="cart.html">
+              <div class="download">
+                <i class="fa-solid fa-download icon-down"></i>
+                <span id="count">0</span>
+              </div>
+            </a>
+          </div>
+          <div class="dropdown">
+            <button id="btn"><i class="fa-solid fa-bars-staggered"></i></button>
+            <ul id="menu" class="dropdown-menu close">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="browse.html">Browse</a></li>
+              <li><a href="details.html">Details</a></li>
+              <li><a href="streams.html">Streams</a></li>
+              <li>
+                <a href="profile.html"
+                  ><span>Profile</span>
+                  <img src="images/profile-header.jpg" alt=""
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- end navBar -->
+    </header>
+    <!-- end Header -->
+
+    <!-- Table -->
+    <div class="container">
+      <div class="table-wrapper">
+        <h3>My Products</h3>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Desc</th>
+                <th>Price</th>
+                <th>Edit</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>...</td>
+                <td>...</td>
+                <td>...</td>
+                <td>
+                  <button class="btn btn-delete">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">Total :</td>
+                <td colspan="3" class="total">1000$</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Copyright &copy; 0006 MyWebsite <span>PCart</span>. All rights reserved.
+      </p>
+      <p>Developed By <span>&lt; &yen;oussef Waleed &gt;</span></p>
+    </footer>
+
+    <script src="JS/all.min.js"></script>
+    <script src="JS/basics.js"></script>
+    <script src="JS/cart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,356 @@
+/* ===================Responsive================= */
+
+/* LabTop */
+@media (min-width: 1200px) {
+    .container main .sm-container .sec-1 .left {
+        width: 35%;
+    }
+
+    .container main .sm-container .sec-1 .right {
+        width: 61.5%;
+    }
+
+    .sec-2 .con-sec .head .h-left,
+    .sec-2 .con-sec .head .h-right {
+        width: 49%;
+    }
+
+    .sec-2 .con-sec .images img {
+        width: 32%;
+    }
+
+    .sec-3 .divs .one-div {
+        width: 49%;
+    }
+
+    .sec-3 h2 {
+        font-size: 35px;
+    }
+}
+
+/* Ipad */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .container main .sm-container .sec-1 .left {
+        width: 35%;
+    }
+
+    .container main .sm-container .sec-1 .right {
+        width: 61.5%;
+    }
+
+    .sec-2 .con-sec .head .h-left,
+    .sec-2 .con-sec .head .h-right {
+        width: 49%;
+    }
+
+    .sec-2 .con-sec .images img {
+        width: 32%;
+    }
+
+    .sec-3 .divs .one-div {
+        width: 49%;
+    }
+
+    .sec-3 h2 {
+        font-size: 30px;
+    }
+}
+
+/* min Ipad */
+@media (min-width: 577px) and (max-width: 991.98px) {
+    .container main .sm-container .sec-1 .left {
+        width: 75%;
+        margin: 0 auto 20px;
+    }
+
+    .container main .sm-container .sec-1 .right {
+        width: 95%;
+        margin: auto;
+    }
+
+    .sec-2 .con-sec .head .h-left,
+    .sec-2 .con-sec .head .h-right {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .sec-2 .con-sec .images img {
+        width: 80%;
+        margin: 0 auto 15px;
+    }
+
+    .sec-2 .con-sec .images img:last-child {
+        margin: auto;
+    }
+
+    .sec-3 .divs .one-div {
+        width: 100%;
+    }
+
+    .sec-3 h2 {
+        font-size: 30px;
+    }
+}
+
+/* Phone */
+@media (max-width: 576px) {
+    .container main .sm-container .sec-1 .left {
+        width: 100%;
+        margin: 0 auto 20px;
+    }
+
+    .container main .sm-container .sec-1 .right {
+        width: 100%;
+        margin: auto;
+    }
+
+    .sec-2 .con-sec .head .h-left,
+    .sec-2 .con-sec .head .h-right {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .sec-2 .con-sec .images img {
+        width: 100%;
+        margin: 0 auto 15px;
+    }
+
+    .sec-2 .con-sec .images img:last-child {
+        margin: auto;
+    }
+
+    .sec-3 .divs .one-div {
+        width: 100%;
+    }
+
+    .sec-3 h2 {
+        font-size: 25px;
+    }
+}
+
+/* Start sec-1 */
+.container main {
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+}
+
+.container main .sm-container .sec-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.container main .sm-container .sec-1 .left img {
+    border-radius: 25px;
+    width: 100%;
+}
+
+.container main .sm-container .sec-1 .right {
+    position: relative;
+}
+
+.container main .sm-container .sec-1 .right a {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 10px;
+    background-color: var(--pink);
+    border-radius: 50%;
+}
+
+.container main .sm-container .sec-1 .right img {
+    border-radius: 25px;
+    width: 100%;
+}
+/* end sec-1 */
+
+/* Start sec-2 */
+.container main .sm-container .sec-2 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.sec-2 h2 {
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sec-2 .con-sec {
+    padding: 25px;
+    border-radius: 25px;
+    background-color: var(--bg-main);
+}
+
+.sec-2 .con-sec .head {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sec-2 .con-sec .head .h-left {
+    background-color: var(--bg-card);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sec-2 .con-sec .head .h-left .left h3 {
+    margin-bottom: 10px;
+}
+
+.sec-2 .con-sec .head .h-left .left p {
+    color: var(--text-muted);
+}
+
+.sec-2 .con-sec .head .h-left .right {
+    text-align: right;
+}
+
+.sec-2 .con-sec .head .h-left .right p {
+    font-size: 16px;
+}
+
+.sec-2 .con-sec .head .h-left .right p:first-child {
+    margin-bottom: 10px;
+}
+
+.sec-2 .con-sec .head .h-left .right p:first-child span {
+    color: goldenrod;
+}
+
+.sec-2 .con-sec .head .h-left .right p:last-child span {
+    color: var(--pink);
+}
+
+.sec-2 .con-sec .head .h-right {
+    background-color: var(--bg-card);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sec-2 .con-sec .head .h-right .big-ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.sec-2 .con-sec .head .h-right .big-ul li ul li:first-child {
+    color: var(--pink);
+    margin-bottom: 8px;
+}
+
+.sec-2 .con-sec .head .h-right .big-ul li:first-child ul li:first-child {
+    color: goldenrod;
+}
+
+.sec-2 .con-sec .images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.sec-2 .con-sec .images img {
+    border-radius: 25px;
+}
+
+.sec-2 .con-sec .para {
+    color: var(--text-muted);
+    line-height: 25px;
+    letter-spacing: 1px;
+}
+
+.sec-2 .con-sec a {
+    display: block;
+    background-color: inherit;
+    border: 2px solid var(--pink);
+    text-align: center;
+    color: var(--pink);
+    padding: 15px;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+
+.sec-2 .con-sec a:hover {
+    background-color: white;
+    color: var(--pink);
+    border: 2px solid white;
+}
+/* end sec-2 */
+
+/* Start sec-3 */
+.container main .sm-container .sec-3 {
+    padding: 25px;
+    border-radius: 25px;
+    background-color: var(--bg-main);
+}
+
+.sec-3 h2 {
+    color: var(--pink);
+}
+
+.sec-3 h2 span {
+    color: white;
+    text-decoration: underline;
+}
+
+.sec-3 .divs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.sec-3 .divs .one-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    border-bottom: 2px solid var(--border-dark);
+    padding-bottom: 20px;
+}
+
+.sec-3 .divs .one-div .left {
+    display: flex;
+    align-items: center;
+}
+
+.sec-3 .divs .one-div .left img {
+    border-radius: 20px;
+}
+
+.sec-3 .divs .one-div .left ul {
+    margin-left: 10px;
+}
+
+.sec-3 .divs .one-div .left ul li:first-child {
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.sec-3 .divs .one-div .left ul li:last-child {
+    color: var(--text-muted);
+}
+
+.sec-3 .divs .one-div .right li:first-child {
+    margin-bottom: 10px;
+}
+
+.sec-3 .divs .one-div .right li:first-child span {
+    color: goldenrod;
+}
+
+.sec-3 .divs .one-div .right li:last-child span {
+    color: var(--pink);
+}

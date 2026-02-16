@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fire-Project</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/browse.css" />
+  </head>
+  <body>
+    <!-- start Header -->
+    <header>
+      <!-- start navBar -->
+      <nav id="navBar">
+        <div class="container">
+          <div class="img-ser">
+            <img src="images/logo.png" alt="" />
+            <div class="inp">
+              <i class="fa-solid fa-magnifying-glass icon-ser"></i>
+              <input type="text" name="search" placeholder="Type Something" />
+            </div>
+            <a href="cart.html">
+              <div class="download">
+                <i class="fa-solid fa-download icon-down"></i>
+                <span id="count">0</span>
+              </div>
+            </a>
+          </div>
+          <div class="dropdown">
+            <button id="btn"><i class="fa-solid fa-bars-staggered"></i></button>
+            <ul id="menu" class="dropdown-menu close">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="browse.html" class="active">Browse</a></li>
+              <li><a href="details.html">Details</a></li>
+              <li><a href="streams.html">Streams</a></li>
+              <li>
+                <a href="profile.html"
+                  ><span>Profile</span>
+                  <img src="images/profile-header.jpg" alt=""
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- end navBar -->
+    </header>
+    <!-- end Header -->
+
+    <div class="container">
+      <main>
+        <div class="sm-container">
+          <!-- Start Section-one -->
+          <div class="head">
+            <section class="sec-1">
+              <h3><span>Featured</span> Games</h3>
+              <div class="carousel-left">
+                <button id="prev-btn">
+                  <i class="fa-solid fa-angle-left"></i>
+                </button>
+                <div class="carousel">
+                  <div class="carousel-slides">
+                    <div class="slide">
+                      <img src="images/featured-01.jpg" alt="" id="image" />
+                      <div class="content">
+                        <div class="left">
+                          <h4>Fortnite</h4>
+                          <span>Sandbox</span>
+                        </div>
+                        <div class="right">
+                          <ul>
+                            <li>
+                              <span><i class="fa-solid fa-star"></i></span>4.9
+                            </li>
+                            <li>
+                              <span><i class="fa-solid fa-download"></i></span
+                              >1.08M
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="slide">
+                      <img src="images/featured-02.jpg" alt="" id="image" />
+                      <div class="content">
+                        <div class="left">
+                          <h4>Fortnite</h4>
+                          <span>Sandbox</span>
+                        </div>
+                        <div class="right">
+                          <ul>
+                            <li>
+                              <span><i class="fa-solid fa-star"></i></span>4.9
+                            </li>
+                            <li>
+                              <span><i class="fa-solid fa-download"></i></span
+                              >1.08M
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="slide">
+                      <img src="images/featured-03.jpg" alt="" id="image" />
+                      <div class="content">
+                        <div class="left">
+                          <h4>Fortnite</h4>
+                          <span>Sandbox</span>
+                        </div>
+                        <div class="right">
+                          <ul>
+                            <li>
+                              <span><i class="fa-solid fa-star"></i></span>4.9
+                            </li>
+                            <li>
+                              <span><i class="fa-solid fa-download"></i></span
+                              >1.08M
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="slide">
+                      <img src="images/featured-02.jpg" alt="" id="image" />
+                      <div class="content">
+                        <div class="left">
+                          <h4>Fortnite</h4>
+                          <span>Sandbox</span>
+                        </div>
+                        <div class="right">
+                          <ul>
+                            <li>
+                              <span><i class="fa-solid fa-star"></i></span>4.9
+                            </li>
+                            <li>
+                              <span><i class="fa-solid fa-download"></i></span
+                              >1.08M
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="slide">
+                      <img src="images/featured-01.jpg" alt="" id="image" />
+                      <div class="content">
+                        <div class="left">
+                          <h4>Fortnite</h4>
+                          <span>Sandbox</span>
+                        </div>
+                        <div class="right">
+                          <ul>
+                            <li>
+                              <span><i class="fa-solid fa-star"></i></span>4.9
+                            </li>
+                            <li>
+                              <span><i class="fa-solid fa-download"></i></span
+                              >1.08M
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button id="next-btn">
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </section>
+            <aside>
+              <h3><span>Top</span> Downloaded</h3>
+              <div class="top-download">
+                <img src="images/stream-05.jpg" alt="" />
+                <div class="content">
+                  <h4>Fortnite</h4>
+                  <p>Sandbox</p>
+                  <span><i class="fa-solid fa-star i-star"></i>4.9</span>
+                  <span
+                    ><i class="fa-solid fa-download i-download"></i>3.2M</span
+                  >
+                  <i class="fa-solid fa-download icon-download"></i>
+                </div>
+              </div>
+              <div class="top-download">
+                <img src="images/stream-07.jpg" alt="" />
+                <div class="content">
+                  <h4>CS-GO</h4>
+                  <p>Legendary</p>
+                  <span><i class="fa-solid fa-star i-star"></i>4.9</span>
+                  <span
+                    ><i class="fa-solid fa-download i-download"></i>3.2M</span
+                  >
+                  <i class="fa-solid fa-download icon-download"></i>
+                </div>
+              </div>
+              <div class="top-download">
+                <img src="images/stream-08.jpg" alt="" />
+                <div class="content">
+                  <h4>PugG</h4>
+                  <p>Battle Royale</p>
+                  <span><i class="fa-solid fa-star i-star"></i>4.9</span>
+                  <span
+                    ><i class="fa-solid fa-download i-download"></i>3.2M</span
+                  >
+                  <i class="fa-solid fa-download icon-download"></i>
+                </div>
+              </div>
+              <div class="top-download">
+                <img src="images/stream-03.jpg" alt="" />
+                <div class="content">
+                  <h4>Fortnite</h4>
+                  <p>Sandbox</p>
+                  <span><i class="fa-solid fa-star i-star"></i>4.9</span>
+                  <span
+                    ><i class="fa-solid fa-download i-download"></i>3.2M</span
+                  >
+                  <i class="fa-solid fa-download icon-download"></i>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <!-- end Section-one -->
+
+          <!-- Start Section-two -->
+          <section class="sec-2">
+            <h2><span>How To Start Your</span> Live Stream</h2>
+            <div class="big-div">
+              <div class="sm-div">
+                <img src="images/service-01.jpg" alt="" />
+                <h3>Go To Your Profile</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Cumque, ea mollitia, eaque quod doloremque aliquam omnis?
+                </p>
+              </div>
+              <div class="sm-div">
+                <img src="images/service-02.jpg" alt="" />
+                <h3>Live Stream Button</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Cumque, ea mollitia, eaque quod doloremque aliquam omnis?
+                </p>
+              </div>
+              <div class="sm-div">
+                <img src="images/service-03.jpg" alt="" />
+                <h3>You Are Live</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Cumque, ea mollitia, eaque quod doloremque aliquam omnis?
+                </p>
+              </div>
+            </div>
+            <a href="profile.html">Go To Profile</a>
+          </section>
+          <!-- end Section-two -->
+
+          <!-- Start Section-three -->
+          <section class="sec-3">
+            <h2><span>Most Popular</span> Live Stream</h2>
+            <div class="streams">
+              <div class="one-stream">
+                <div class="image">
+                  <img src="images/stream-03.jpg" alt="" />
+                  <span class="eye"><i class="fa-solid fa-eye"></i> 1.2K</span>
+                  <span class="game"
+                    ><i class="fa-solid fa-gamepad"></i> CS-GO</span
+                  >
+                  <span class="live">Live</span>
+                </div>
+                <img src="images/avatar-01.jpg" alt="" />
+                <div class="content">
+                  <p>
+                    <span><i class="fa-solid fa-check"></i></span> KenganC
+                  </p>
+                  <h4>Just Talking With Fans</h4>
+                </div>
+              </div>
+              <div class="one-stream">
+                <div class="image">
+                  <img src="images/stream-05.jpg" alt="" />
+                  <span class="eye"><i class="fa-solid fa-eye"></i> 1.2K</span>
+                  <span class="game"
+                    ><i class="fa-solid fa-gamepad"></i> CS-GO</span
+                  >
+                  <span class="live">Live</span>
+                </div>
+                <img src="images/avatar-02.jpg" alt="" />
+                <div class="content">
+                  <p>
+                    <span><i class="fa-solid fa-check"></i></span> LunaMa
+                  </p>
+                  <h4>CS-GO 36 Hours Live Stream</h4>
+                </div>
+              </div>
+              <div class="one-stream">
+                <div class="image">
+                  <img src="images/stream-01.jpg" alt="" />
+                  <span class="eye"><i class="fa-solid fa-eye"></i> 1.2K</span>
+                  <span class="game"
+                    ><i class="fa-solid fa-gamepad"></i> CS-GO</span
+                  >
+                  <span class="live">Live</span>
+                </div>
+                <img src="images/avatar-03.jpg" alt="" />
+                <div class="content">
+                  <p>
+                    <span><i class="fa-solid fa-check"></i></span> Areluwa
+                  </p>
+                  <h4>Maybe Nathej Allnight Chillin'</h4>
+                </div>
+              </div>
+              <div class="one-stream">
+                <div class="image">
+                  <img src="images/stream-02.jpg" alt="" />
+                  <span class="eye"><i class="fa-solid fa-eye"></i> 1.2K</span>
+                  <span class="game"
+                    ><i class="fa-solid fa-gamepad"></i> CS-GO</span
+                  >
+                  <span class="live">Live</span>
+                </div>
+                <img src="images/avatar-04.jpg" alt="" />
+                <div class="content">
+                  <p>
+                    <span><i class="fa-solid fa-check"></i></span> GangTm
+                  </p>
+                  <h4>Live Streaming Till Morning</h4>
+                </div>
+              </div>
+            </div>
+            <a href="streams.html">Discover All Streams</a>
+          </section>
+          <!-- end section-three -->
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <p>
+        Copyright &copy; 0006 MyWebsite <span>P2</span>. All rights reserved.
+      </p>
+      <p>Developed By <span>&lt; &yen;oussef Waleed &gt;</span></p>
+    </footer>
+
+    <script src="JS/all.min.js"></script>
+    <script src="JS/basics.js"></script>
+    <script src="JS/browse.js"></script>
+  </body>
+</html>

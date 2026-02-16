@@ -1,0 +1,613 @@
+/* ===================Responsive================= */
+
+/* LabTop */
+@media (min-width: 1200px) {
+
+    main .sm-container .sec-1 {
+        width: 70%;
+    }
+
+    .sec-1 .carousel .carousel-slides .slide {
+        width: calc((100% - 60px) / 3);
+        margin: 0 10px;
+    }
+
+    main .sm-container .head {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    main .sm-container aside {
+        width: 28%;
+        padding: 25px;
+    }
+
+    aside .top-download img {
+        width: 80px;
+    }
+
+    aside .top-download .content {
+        margin-left: 15px;
+    }
+
+    aside .top-download .content p {
+        margin-bottom: 10px;
+    }
+
+    aside .top-download .content .icon-download {
+        font-size: 22px;
+        top: 10%;
+        padding: 10px 7px;
+    }
+
+    .container main .sm-container .sec-2 {
+        margin-top: 60px;
+    }
+
+    .sec-2 h2,
+    .sec-3 h2 {
+        font-size: 35px;
+    }
+
+    .sec-2 .big-div .sm-div {
+        width: 32.5%;
+    }
+
+    .sec-2 a {
+        width: 20%;
+        margin: 25px auto;
+    }
+
+    .sec-3 .streams .one-stream {
+        width: 23.5%;
+    }
+
+    .sec-3 a {
+        left: 40%;
+    }
+}
+
+/* Ipad */
+@media (min-width: 992px) and (max-width: 1199px) {
+    main .sm-container .sec-1 {
+        width: 70%;
+    }
+
+    .sec-1 .carousel .carousel-slides .slide {
+        width: calc((100% - 60px) / 2);
+        margin: 0 15px;
+    }
+
+    main .sm-container .head {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    main .sm-container aside {
+        width: 28%;
+        padding: 15px;
+    }
+
+    aside .top-download img {
+        width: 60px;
+    }
+
+    aside .top-download .content {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+
+    aside .top-download .content p {
+        margin-bottom: 5px;
+    }
+
+    aside .top-download .content .icon-download {
+        font-size: 17px;
+        top: 10%;
+        padding: 10px 7px;
+    }
+
+    .container main .sm-container .sec-2 {
+        margin-top: 40px;
+    }
+
+    .sec-2 h2,
+    .sec-3 h3 {
+        font-size: 35px;
+    }
+
+    .sec-2 .big-div .sm-div {
+        width: 32.5%;
+    }
+
+    .sec-2 a {
+        width: 20%;
+        margin: 25px auto;
+    }
+
+    .sec-3 .streams .one-stream {
+        width: 23.5%;
+    }
+
+    .sec-3 a {
+        left: 37.5%;
+    }
+}
+
+/* min Ipad */
+@media (min-width: 577px) and (max-width: 991.98px) {
+    main .sm-container .sec-1 {
+        width: 100%;
+    }
+
+    .sec-1 .carousel .carousel-slides .slide {
+        width: calc((100% - 60px) / 2);
+        margin: 0 15px;
+    }
+
+    main .sm-container aside {
+        width: 85%;
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    aside .top-download img {
+        width: 80px;
+    }
+
+    aside .top-download .content {
+        margin-left: 15px;
+    }
+
+    aside .top-download .content p {
+        margin-bottom: 10px;
+    }
+
+    aside .top-download .content .icon-download {
+        font-size: 22px;
+        top: 10%;
+        padding: 10px 7px;
+    }
+
+    .container main .sm-container .sec-2 {
+        margin-top: 40px;
+    }
+
+    .sec-2 h2,
+    .sec-3 h2 {
+        font-size: 30px;
+    }
+
+    .sec-2 .big-div .sm-div {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .sec-2 a {
+        width: 35%;
+        margin: 5px auto;
+    }
+
+    .sec-3 .streams .one-stream {
+        width: 49%;
+        margin-bottom: 25px;
+    }
+
+    .sec-3 a {
+        left: 35.5%;
+    }
+}
+
+/* Phone */
+@media (max-width: 576px) {
+    main .sm-container .sec-1 {
+        width: 100%;
+    }
+
+    .sec-1 .carousel .carousel-slides .slide {
+        width: 100%;
+        margin: 0 0px;
+    }
+
+    main .sm-container aside {
+        width: 95%;
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    aside .top-download img {
+        width: 80px;
+    }
+
+    aside .top-download .content {
+        margin-left: 15px;
+    }
+
+    aside .top-download .content p {
+        margin-bottom: 10px;
+    }
+
+    aside .top-download .content .icon-download {
+        font-size: 22px;
+        top: 10%;
+        padding: 10px 7px;
+    }
+
+    .container main .sm-container .sec-2 {
+        margin-top: 20px;
+    }
+
+    .sec-2 h2,
+    .sec-3 h2 {
+        font-size: 20px;
+    }
+
+    .sec-2 .big-div .sm-div {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .sec-2 a {
+        width: 50%;
+        margin: 0px auto;
+    }
+
+    .sec-3 .streams .one-stream {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .sec-3 a {
+        left: 20%;
+    }
+}
+
+/* Start sec-1 */
+main {
+    padding-bottom: 50px;
+    margin-bottom: 30px;
+}
+
+main .sm-container .sec-1 {
+    background-color: var(--bg-main);
+    border-radius: 25px;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.sec-1 h3 {
+    font-size: 33px;
+    margin-bottom: 15px;
+    color: var(--pink);
+    margin-left: 15px;
+}
+
+.sec-1 h3 span {
+    color: white;
+    text-decoration: underline;
+}
+
+.sec-1 .carousel-left {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.sec-1 .carousel {
+    overflow: hidden;
+    width: 100%;
+}
+
+.sec-1 .carousel .carousel-slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.sec-1 .carousel .carousel-slides .slide {
+    color: white;
+    flex-shrink: 0;
+    border-radius: 15px;
+}
+
+.sec-1 button {
+    position: absolute;
+    transition: all 0.3s;
+}
+
+.sec-1 button#next-btn {
+    right: -70px;
+    font-size: 23px;
+    background-color: #33333386;
+    color: white;
+    padding: 8px;
+    border-radius: 25px;
+}
+
+.sec-1:hover button#next-btn {
+    right: 0px;
+}
+
+.sec-1 button#prev-btn {
+    left: -70px;
+    font-size: 23px;
+    background-color: #33333386;
+    color: white;
+    padding: 8px;
+    border-radius: 25px;
+    z-index: 5;
+}
+
+.sec-1:hover button#prev-btn {
+    left: 0px;
+}
+
+.sec-1 .carousel .slide img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.sec-1 .carousel .slide .content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec-1 .carousel .slide .content ul {
+    text-align: right;
+    margin-top: 5px;
+}
+
+.sec-1 .carousel .slide .content ul li {
+    margin-bottom: 10px;
+}
+
+.sec-1 .carousel .slide .content .left h4 {
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.sec-1 .carousel .slide .content .left span {
+    font-size: 17px;
+    font-weight: 300;
+    color: var(--text-muted);
+}
+
+.sec-1 .carousel .slide .content .right ul li {
+    text-align: right;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.sec-1 .carousel .slide .content .right ul li:first-child span {
+    color: goldenrod;
+    font-size: 17px;
+}
+
+.sec-1 .carousel .slide .content .right ul li:last-child span {
+    color: var(--pink);
+    font-size: 17px;
+}
+
+main .sm-container aside {
+    background-color: var(--bg-main);
+    height: 565px;
+    border-radius: 25px;
+}
+
+aside h3 {
+    font-size: 30px;
+    color: var(--pink);
+}
+
+aside h3 span {
+    color: white;
+    text-decoration: underline;
+}
+
+aside .top-download {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    border-bottom: 2px solid var(--border-dark);
+    padding-bottom: 10px;
+}
+
+aside .top-download img {
+    border-radius: 20px;
+}
+
+aside .top-download .content h4 {
+    margin-bottom: 5px;
+}
+
+aside .top-download .content p {
+    color: var(--text-muted);
+}
+
+aside .top-download .content span .i-star {
+    color: goldenrod;
+}
+
+aside .top-download .content span .i-download {
+    color: var(--pink);
+}
+
+aside .top-download .content .icon-download {
+    color: var(--pink);
+    position: absolute;
+    right: 0;
+    border-radius: 50%;
+    background-color: var(--bg-card);
+}
+/* end sec-1 */
+
+/* Start sec-2 */
+.sec-2 h2 {
+    text-align: center;
+    color: var(--pink);
+}
+
+.sec-2 h2 span {
+    color: white;
+    text-decoration: underline;
+}
+
+.sec-2 .big-div {
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sec-2 .big-div .sm-div {
+    padding: 25px;
+    border: 2px solid var(--border-dark);
+    border-radius: 20px;
+}
+
+.sec-2 .big-div .sm-div img {
+    border-radius: 50%;
+}
+
+.sec-2 .big-div .sm-div h3 {
+    margin: 15px 0px 10px;
+}
+
+.sec-2 .big-div .sm-div p {
+    color: var(--text-muted);
+    line-height: 30px;
+    font-size: 15px;
+}
+
+.sec-2 a {
+    color: white;
+    background-color: var(--pink);
+    padding: 15px 25px;
+    border-radius: 25px;
+    text-align: center;
+    display: block;
+    font-size: 17px;
+}
+
+.sec-2 a:hover {
+    color: var(--pink);
+    background-color: white;
+}
+/* end sec-2 */
+
+/* Start sec-3 */
+.container main .sm-container .sec-3 {
+    background-color: var(--bg-main);
+    border-radius: 25px;
+    padding: 25px;
+    margin-top: 30px;
+    position: relative;
+}
+
+.sec-3 h2 {
+    color: var(--pink);
+}
+
+.sec-3 h2 span {
+    color: white;
+    text-decoration: underline;
+}
+
+.sec-3 .streams {
+    margin-top: 30px;
+    margin-bottom: 35px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sec-3 .streams .one-stream .image {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.sec-3 .streams .one-stream .image img {
+    border-radius: 20px;
+    width: 100%;
+}
+
+.sec-3 .streams .one-stream .image span {
+    position: absolute;
+    background-color: #e75e8ecc;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: all 0.4s;
+    opacity: 0;
+}
+
+.sec-3 .streams .one-stream .image span.eye {
+    bottom: -30px;
+    left: 16%;
+}
+
+.sec-3 .streams .one-stream .image span.game {
+    bottom: -30px;
+    right: 16%;
+}
+
+.sec-3 .streams .one-stream .image:hover span.eye,
+.sec-3 .streams .one-stream .image:hover span.game {
+    bottom: 15px;
+    opacity: 1;
+}
+
+.sec-3 .streams .one-stream .image span.live {
+    top: 15px;
+    right: -50px;
+}
+
+.sec-3 .streams .one-stream .image:hover span.live {
+    right: 10px;
+    opacity: 1;
+}
+
+.sec-3 .streams .one-stream img {
+    border-radius: 50%;
+}
+
+.sec-3 .streams .one-stream .content {
+    display: inline-block;
+    width: 77%;
+    margin-left: 5px;
+}
+
+.sec-3 .streams .one-stream .content p {
+    color: var(--pink);
+}
+
+.sec-3 .streams .one-stream .content p span {
+    padding: 3px 2.5px;
+    background-color: var(--pink);
+    color: white;
+    font-size: 13px;
+    border-radius: 50%;
+}
+
+.sec-3 .streams .one-stream .content h4 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.sec-3 a {
+    color: white;
+    background-color: var(--pink);
+    padding: 15px 35px;
+    border-radius: 25px;
+    text-align: center;
+    display: block;
+    font-size: 17px;
+    position: absolute;
+}
+
+.sec-3 a:hover {
+    color: var(--pink);
+    background-color: white;
+}
